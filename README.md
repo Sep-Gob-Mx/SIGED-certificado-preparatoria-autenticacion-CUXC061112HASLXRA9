@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CUXC061112HASLXRA9
+CUXC061112HASLXRA9
